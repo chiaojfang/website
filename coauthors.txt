@@ -5,9 +5,7 @@
 #
 # Format:   Name = URL          (lines starting with # are ignored)
 # After editing, run:  node tools/bib2html.mjs
-#
-# Source: links that appear on patrickbaudisch.com (December 2026), copied exactly,
-# plus that page itself for Patrick Baudisch, and links added by hand (Vivian Hsinyueh Chan).
+
 
 # --- personal websites
 Muhammad Abdullah = https://www.muhammad-abdullah.com/
