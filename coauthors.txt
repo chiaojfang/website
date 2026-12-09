@@ -1,0 +1,43 @@
+# Co-authors' websites.
+# In the publication list, an author whose name matches a line here becomes a link.
+# Matching ignores accents, capitals, spaces and hyphens, but otherwise the name must be
+# written as in publications.bib (e.g. "Horatio Montero Hamkins", not "Horatio Hamkins").
+#
+# Format:   Name = URL          (lines starting with # are ignored)
+# After editing, run:  node tools/bib2html.mjs
+#
+# Source: links that appear on patrickbaudisch.com (December 2026), copied exactly,
+# plus that page itself for Patrick Baudisch, and links added by hand (Vivian Hsinyueh Chan).
+
+# --- personal websites
+Muhammad Abdullah = https://www.muhammad-abdullah.com/
+Gustav Ahlgrimm = https://gustavahlgrimm.de/
+Patrick Baudisch = https://patrickbaudisch.com/
+David Bizer = https://davidbizer.com/
+Vivian Hsinyueh Chan = http://vivianchan.tw/
+Lung-Pan Cheng = https://www.lungpancheng.tw/
+Horatio Montero Hamkins = https://horatio.hamkins.org/
+Shohei Katakura = https://katakurashohei.me/
+Robert Kovacs = https://robertkovax.com/
+Conrad Lempert = https://conradlempert.de/
+Antonius Naumann = https://antonius.dev/
+Lukas Rambold = https://rambold.io/
+Laurenz Seidel = https://www.laurenzseidel.com/
+Martin Taraz = https://martintaraz.de/
+
+# --- LinkedIn (no personal website listed)
+Julian Arnold = https://www.linkedin.com/in/julianaarnold
+Jonas Baron = https://www.linkedin.com/in/jonas-baron-0958312b1/
+Edgar Bennemann = https://www.linkedin.com/in/edgar-bennemann-47b0b4240/
+Min Deng = https://www.linkedin.com/in/min-deng-675063212?originalSubdomain=de
+Konrad Gerlach = https://www.linkedin.com/in/konrad-gerlach-15203b228/
+Mehdi Gouasmi = https://www.linkedin.com/in/mgou/
+Tom Haas = https://www.linkedin.com/in/haas-tom/?locale=en
+Lino Hellige = https://www.linkedin.com/in/lino-hellige-5103ab3a7/
+Helena Lendowski = https://www.linkedin.com/in/helena-lendowski/?locale=en
+Katharina Posegga = https://www.linkedin.com/in/katharina-posegga-686ba52b5/?locale=en
+Yoan Tchorenev = https://www.linkedin.com/in/yoan-tchorenev-41201626b/
+
+# --- no link found yet (add one by writing "Name = URL" above)
+# Leonard Del Federico, Anton Hackl, Thomas Kern,
+# Corvin Kögler, Clara Lempert, Wieland Storch, Ben Wernicke

@@ -1,0 +1,116 @@
+% ============================================================================
+%  Publications shown on the website.
+%
+%  To add a paper:
+%    1. Paste its BibTeX here (e.g. ACM DL → "Export Citation" → BibTeX).
+%    2. Put the thumbnail / PDF in publications/<short-name>/ and add the
+%       website fields below to the entry.
+%    3. Run:  node tools/bib2html.mjs
+%
+%  Order: newest year first; papers from the same year keep the order below.
+%  Numbers like [6] are assigned automatically.
+%
+%  Website-only fields (all optional; ignored by LaTeX):
+%    thumbnail = {publications/xyz/thumbnail.jpg}   image or .mp4 loop
+%    pdf       = {publications/xyz/paper.pdf}       → "Paper"
+%    video     = {https://youtu.be/...}             → "Video"
+%    talk      = {https://youtu.be/...}             → "Talk"
+%    slides, poster, code, project, demo            → more link buttons
+%    kind      = {poster}                           venue line: "poster at UIST 2026"
+%                (default: "full paper at ..."; the venue comes from the series
+%                field, e.g. "UIST '26" → "UIST 2026")
+%    venue     = {Best of CHI 2026}                 replaces the whole venue line
+%    award     = {Best Paper Award}                 shown next to the venue
+%    hidden    = {true}                             keep it here but don't show it
+%  The doi field becomes the "ACM DL" (or "DOI") link automatically.
+% ============================================================================
+
+@inproceedings{5dof,
+  author    = {Naumann, Antonius and Fang, Chiao and Rambold, Lukas and Taraz, Martin and Haas, Tom and Baron, Jonas and Posegga, Katharina and Bennemann, Edgar and K{\"o}gler, Corvin and Del Federico, Leonard and Arnold, Julian and Ahlgrimm, Gustav and Katakura, Shohei and Abdullah, Muhammad and Kovacs, Robert and Baudisch, Patrick},
+  title     = {The Future of 5DOF Laser Cutting Is Personal},
+  booktitle = {Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology},
+  series    = {UIST '26},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3830398.3830674},
+  abstract  = {There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers' existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x higher loads, and cut-in-place mechanisms.},
+  thumbnail = {publications/5dof/thumbnail.jpg},
+  pdf       = {publications/5dof/5DoF.pdf},
+  video     = {https://youtu.be/bcIeLUIujQk},
+}
+
+@inproceedings{packer,
+  author    = {Katakura, Shohei and Fang, Chiao and Rambold, Lukas and Taraz, Martin and Hellige, Lino and Kovacs, Robert and Abdullah, Muhammad and Baudisch, Patrick},
+  title     = {P{\AA}CKER: Making Large Laser-Cut Objects Easy to Store and Transport},
+  booktitle = {Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology},
+  series    = {UIST '26},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3830398.3830605},
+  abstract  = {We present P{\AA}CKER, a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, P{\AA}CKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor's site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver's site. P{\AA}CKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type. Models componentized using P{\AA}CKER are robust: in our technical evaluation, they withstood 94Nm+ of torque. In our user study, participants assembled decomposed chair models about 3.6x faster than the control group and rated them as requiring less demand to assemble.},
+  thumbnail = {publications/packer/thumbnail.jpg},
+  pdf       = {publications/packer/Packer.pdf},
+  video     = {https://youtu.be/EMKwC1vIGPE},
+}
+
+@inproceedings{airforce,
+  author    = {Rambold, Lukas and Kovacs, Robert and Deng, Min and Naumann, Antonius and Gerlach, Konrad and Montero Hamkins, Horatio and Lendowski, Helena and Fang, Chiao and Katakura, Shohei and Lempert, Conrad and Abdullah, Muhammad and Baudisch, Patrick},
+  title     = {AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  series    = {CHI '26},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3772318.3791706},
+  abstract  = {AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100\% material reuse. The system introduces three intergrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output. These actuators, combined with a high-pressure lap-sealed tube design, can sustain 200 mBar and generate forces up to 480 N, 1420 N, and 2330 N. A Blender plugin helps design the tube-based truss, place actuators, and optimize airflow routing. It exports labeled instructions for sealing, constricting, folding, inserting inlets, and adding blowers. A companion app animates the final structures. AirForce enables lightweight, portable, and human-scale applications, demonstrated by a 6-DOF VR motion platform and an 8 m tall, 16 m long animatronic T-Rex.},
+  thumbnail = {publications/airforce/thumbnail.png},
+  pdf       = {publications/airforce/AirForce.pdf},
+  video     = {https://www.youtube.com/watch?v=BZJZXvs7Sbg},
+}
+
+@inproceedings{mallet,
+  author    = {Katakura, Shohei and Fang, Chiao and Gouasmi, Mehdi and Hellige, Lino and Tchorenev, Yoan and Bizer, David and Lempert, Conrad and Taraz, Martin and Abdullah, Muhammad and Baudisch, Patrick},
+  title     = {Mallet-Based Assembly: Enabling Load-Bearing Laser-Cut Models},
+  booktitle = {Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology},
+  series    = {UIST '25},
+  year      = {2025},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3746059.3747788},
+  abstract  = {Laser cutting has a long tradition of building load-bearing 3D objects based on box joints and T-joints, as these joints are naturally robust against compression and shearing. Achieving robustness against tension, however, is challenging. One presumed solution is to make all joints extremely tight, to the point where they can only be assembled using a mallet. However, our survey found that making joints tight can cause models to break during assembly. In this paper, we identify the 10 underlying issues and present techniques for overcoming them: by extending parts with what we call scaffolding or by adjusting the models' assembly order, so as to bypass states that are subject to these issues. Based on our user study and analysis of laser-cut models, scaffolding speeds up assembly for an average of 14\% of the assembly operations per model, which in turn gives an average of 1.3x speed-up per model, and 70\% of the models would benefit from the adjusted assembly order, that in the absence of such, would require higher assembly effort.},
+  thumbnail = {publications/mallet/thumbnail.png},
+  pdf       = {publications/mallet/Mallet.pdf},
+  video     = {https://www.youtube.com/watch?v=M2yI1XanZts},
+}
+
+@inproceedings{popcore,
+  author    = {Abdullah, Muhammad and Seidel, Laurenz and Wernicke, Ben and Gouasmi, Mehdi and Hackl, Anton and Kern, Thomas and Lempert, Conrad and Lempert, Clara and Bizer, David and Storch, Wieland and Fang, Chiao and Baudisch, Patrick},
+  title     = {PopCore: Personal Fabrication of 3D Foamcore Models for Professional High-Quality Applications in Design and Architecture},
+  booktitle = {Proceedings of the 9th Annual ACM Symposium on Computational Fabrication},
+  series    = {SCF '24},
+  year      = {2024},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3639473.3665787},
+  abstract  = {PopCore is a fabrication technique that laser-cuts 3D models from paper-foam-paper sandwich materials. Its key elements are two laser-cut lever mechanisms that allow users to break off surrounding residue material, thereby ``excavating'' joints efficiently and with very high precision, which PopCore produces by laser cutting from the top and bottom. This produces flush joints, folded edges that are perfectly straight, and no burn marks---giving models a homogeneous, clean look. This allows applying personal fabrication to new fields, including industrial design, architecture, and packaging design, that require a visual finish beyond what traditional personal fabrication delivers. We present the algorithms and a software tool that generates PopCore automatically. Our user study participants rated PopCore models significantly more visually appealing (7.9/9) than models created using techniques from the related work (4.7/9 and 2.3/9) and suitable for presentation models (11/12 participants), products (10/12 participants) and high-end packaging (10/12 participants).},
+  thumbnail = {publications/popcore/thumbnail.png},
+  pdf       = {publications/popcore/PopCore.pdf},
+  video     = {https://www.youtube.com/watch?v=Q8P47VxnNj0},
+}
+
+@inproceedings{flaticulation,
+  author    = {Fang, Chiao and Chan, Vivian Hsinyueh and Cheng, Lung-Pan},
+  title     = {Flaticulation: Laser Cutting Joints with Articulated Angles},
+  booktitle = {Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology},
+  series    = {UIST '22},
+  year      = {2022},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3526113.3545695},
+  abstract  = {We present Flaticulation, a method to laser cut joints that clutch two cut-in-place flat boards at designated articulated angles. We discover special T-patterns added on the shared edge of two pieces allowing them to be clutched at a bending angle. We analyze the structure and propose a parametric model regarding the T-pattern under laser cutting to predict the joint articulated angle. We provide a user interface for our example applications, including fast assembling unfolded 3D polygonal models and adding detent mechanisms for functional objects such as a mouse and reconfigurable objects such as a headphone. The Flaticulation workflow starts by using our Rhino plugin to unfold a user-loaded 3D model and adding corresponding articulated joints on a 2D plan. Users can also manually apply articulated joints or detent hinges on selected edges. The laser cut pieces can then be assembled by folding and clutching all pieces at the right angles. Functional objects with mechanisms can be fabricated with Flaticulation using articulated joints and detent hinges. We validate our proposed model by measuring real prototypes and conducting stress-strain analysis to understand their structural strength among joints with different articulated angles.},
+  thumbnail = {publications/flaticulation/thumbnail.jpg},
+  pdf       = {publications/flaticulation/Flaticulation.pdf},
+  video     = {publications/flaticulation/Flaticulation_Teaser.mp4},
+}

@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chiao Fang</title>
+  <meta name="description" content="Chiao Fang — PhD student in the HCI Lab at Hasso Plattner Institute. Research on laser cutting and personal fabrication.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+
+  <!-- ===================================================================
+       NAVIGATION BAR
+       =================================================================== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/"><img src="images/logo.png" alt="Chiao Fang"></a>
+      <ul class="nav-links">
+        <li><a href="#about">home</a></li>
+        <li><a href="#publications">publications</a></li>
+        <li><a href="#portfolio">portfolio</a></li>
+        <li><a href="files/CV.pdf" target="_blank">CV</a></li>
+      </ul>
+      <button class="menu-toggle" type="button" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================================================================
+         ABOUT
+         Background photo: the <div class="photo"> line in each section.
+         Class "parallax" on the <section> = the photo stays still while the
+         page scrolls over it (the "swipe up" effect). Remove it to let it scroll.
+         Optional tint over a photo: --overlay: rgba(0,0,0,.3) (darker) or rgba(255,255,255,.4) (lighter).
+         =================================================================== -->
+    <section id="about" class="section parallax">
+      <div class="photo" style="background-image: url(images/backgrounds/background.jpg); background-position: center bottom"></div>
+      <div class="container about">
+
+        <div class="profile">
+          <img class="avatar" src="images/avatar.jpg" alt="Chiao Fang">
+          <h1 class="name">Chiao Fang</h1>
+          <div class="role">PhD Student with <a href="https://www.patrickbaudisch.com/">Patrick Baudisch</a><br>at <a href="https://hpi.de/baudisch/home.html">Hasso Plattner Institute (HPI)</a></div>
+          <div class="email">chiao[at]fang.tw</div>
+          <ul class="social">
+            <li><a href="https://scholar.google.com/citations?user=-bdriG4AAAAJ&amp;hl=en" title="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+            <li><a href="files/CV.pdf" target="_blank" title="CV"><i class="ai ai-cv"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="bio">
+          <p>I am a PhD student with <a href="https://www.patrickbaudisch.com/">Patrick Baudisch</a> at Hasso Plattner Institute. My research interest lies in Human-Computer Interaction (HCI), specifically laser-cutting in personal fabrication.</p>
+          <p>I have always been interested in exploring materials and fabrication methods with my side-projects, which can be found in my <a href="#portfolio">portfolio</a>.</p>
+          <p>Previously, at National Taiwan University, I worked with Professor <a href="http://www.lungpancheng.tw/">Lung-pan Cheng</a> on projects in personal fabrication, shape displays, and tangible interaction, and with Professor <a href="https://mikechen.com/">Mike Y. Chen</a> on haptics and virtual reality. There, I earned my Bachelor’s degree in Computer Science &amp; Information Engineering, with a minor in Mechanical Engineering.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================================================================
+         PUBLICATIONS
+         The list is generated from publications.bib — don't edit it here.
+         After changing publications.bib, run:   node tools/bib2html.mjs
+         =================================================================== -->
+    <section id="publications" class="section">
+      <div class="photo" style="background-image: url(images/backgrounds/background_low.png); background-position: center top"></div>
+      <div class="container">
+        <h2 class="section-title"><span class="label">personal fabrication</span> <span class="sep">|</span> full papers at ACM CHI/UIST/SCF</h2>
+
+        <div class="pubs">
+          <!-- PUBLICATIONS:START -->
+          <article class="pub" id="5dof">
+            <a class="pub-thumb-link" href="publications/5dof/5DoF.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/5dof/thumbnail.jpg" alt="The Future of 5DOF Laser Cutting Is Personal" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[6] The Future of 5DOF Laser Cutting Is Personal</h3>
+              <div class="pub-authors"><a href="https://antonius.dev/" target="_blank" rel="noopener">Antonius Naumann</a>, <strong>Chiao Fang</strong>, <a href="https://rambold.io/" target="_blank" rel="noopener">Lukas Rambold</a>, <a href="https://martintaraz.de/" target="_blank" rel="noopener">Martin Taraz</a>, <a href="https://www.linkedin.com/in/haas-tom/?locale=en" target="_blank" rel="noopener">Tom Haas</a>, <a href="https://www.linkedin.com/in/jonas-baron-0958312b1/" target="_blank" rel="noopener">Jonas Baron</a>, <a href="https://www.linkedin.com/in/katharina-posegga-686ba52b5/?locale=en" target="_blank" rel="noopener">Katharina Posegga</a>, <a href="https://www.linkedin.com/in/edgar-bennemann-47b0b4240/" target="_blank" rel="noopener">Edgar Bennemann</a>, Corvin Kögler, Leonard Del Federico, <a href="https://www.linkedin.com/in/julianaarnold" target="_blank" rel="noopener">Julian Arnold</a>, <a href="https://gustavahlgrimm.de/" target="_blank" rel="noopener">Gustav Ahlgrimm</a>, <a href="https://katakurashohei.me/" target="_blank" rel="noopener">Shohei Katakura</a>, <a href="https://www.muhammad-abdullah.com/" target="_blank" rel="noopener">Muhammad Abdullah</a>, <a href="https://robertkovax.com/" target="_blank" rel="noopener">Robert Kovacs</a>, and <a href="https://patrickbaudisch.com/" target="_blank" rel="noopener">Patrick Baudisch</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology">full paper at UIST 2026</span></div>
+              <div class="pub-links">
+                <a href="publications/5dof/5DoF.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="https://youtu.be/bcIeLUIujQk" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3830398.3830674" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub" id="packer">
+            <a class="pub-thumb-link" href="publications/packer/Packer.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/packer/thumbnail.jpg" alt="PÅCKER: Making Large Laser-Cut Objects Easy to Store and Transport" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[5] PÅCKER: Making Large Laser-Cut Objects Easy to Store and Transport</h3>
+              <div class="pub-authors"><a href="https://katakurashohei.me/" target="_blank" rel="noopener">Shohei Katakura</a>, <strong>Chiao Fang</strong>, <a href="https://rambold.io/" target="_blank" rel="noopener">Lukas Rambold</a>, <a href="https://martintaraz.de/" target="_blank" rel="noopener">Martin Taraz</a>, <a href="https://www.linkedin.com/in/lino-hellige-5103ab3a7/" target="_blank" rel="noopener">Lino Hellige</a>, <a href="https://robertkovax.com/" target="_blank" rel="noopener">Robert Kovacs</a>, <a href="https://www.muhammad-abdullah.com/" target="_blank" rel="noopener">Muhammad Abdullah</a>, and <a href="https://patrickbaudisch.com/" target="_blank" rel="noopener">Patrick Baudisch</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology">full paper at UIST 2026</span></div>
+              <div class="pub-links">
+                <a href="publications/packer/Packer.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="https://youtu.be/EMKwC1vIGPE" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3830398.3830605" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub" id="airforce">
+            <a class="pub-thumb-link" href="publications/airforce/AirForce.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/airforce/thumbnail.png" alt="AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[4] AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube</h3>
+              <div class="pub-authors"><a href="https://rambold.io/" target="_blank" rel="noopener">Lukas Rambold</a>, <a href="https://robertkovax.com/" target="_blank" rel="noopener">Robert Kovacs</a>, <a href="https://www.linkedin.com/in/min-deng-675063212?originalSubdomain=de" target="_blank" rel="noopener">Min Deng</a>, <a href="https://antonius.dev/" target="_blank" rel="noopener">Antonius Naumann</a>, <a href="https://www.linkedin.com/in/konrad-gerlach-15203b228/" target="_blank" rel="noopener">Konrad Gerlach</a>, <a href="https://horatio.hamkins.org/" target="_blank" rel="noopener">Horatio Montero Hamkins</a>, <a href="https://www.linkedin.com/in/helena-lendowski/?locale=en" target="_blank" rel="noopener">Helena Lendowski</a>, <strong>Chiao Fang</strong>, <a href="https://katakurashohei.me/" target="_blank" rel="noopener">Shohei Katakura</a>, <a href="https://conradlempert.de/" target="_blank" rel="noopener">Conrad Lempert</a>, <a href="https://www.muhammad-abdullah.com/" target="_blank" rel="noopener">Muhammad Abdullah</a>, and <a href="https://patrickbaudisch.com/" target="_blank" rel="noopener">Patrick Baudisch</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems">full paper at CHI 2026</span></div>
+              <div class="pub-links">
+                <a href="publications/airforce/AirForce.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="https://www.youtube.com/watch?v=BZJZXvs7Sbg" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3772318.3791706" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub" id="mallet">
+            <a class="pub-thumb-link" href="publications/mallet/Mallet.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/mallet/thumbnail.png" alt="Mallet-Based Assembly: Enabling Load-Bearing Laser-Cut Models" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[3] Mallet-Based Assembly: Enabling Load-Bearing Laser-Cut Models</h3>
+              <div class="pub-authors"><a href="https://katakurashohei.me/" target="_blank" rel="noopener">Shohei Katakura</a>, <strong>Chiao Fang</strong>, <a href="https://www.linkedin.com/in/mgou/" target="_blank" rel="noopener">Mehdi Gouasmi</a>, <a href="https://www.linkedin.com/in/lino-hellige-5103ab3a7/" target="_blank" rel="noopener">Lino Hellige</a>, <a href="https://www.linkedin.com/in/yoan-tchorenev-41201626b/" target="_blank" rel="noopener">Yoan Tchorenev</a>, <a href="https://davidbizer.com/" target="_blank" rel="noopener">David Bizer</a>, <a href="https://conradlempert.de/" target="_blank" rel="noopener">Conrad Lempert</a>, <a href="https://martintaraz.de/" target="_blank" rel="noopener">Martin Taraz</a>, <a href="https://www.muhammad-abdullah.com/" target="_blank" rel="noopener">Muhammad Abdullah</a>, and <a href="https://patrickbaudisch.com/" target="_blank" rel="noopener">Patrick Baudisch</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology">full paper at UIST 2025</span></div>
+              <div class="pub-links">
+                <a href="publications/mallet/Mallet.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="https://www.youtube.com/watch?v=M2yI1XanZts" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3746059.3747788" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub" id="popcore">
+            <a class="pub-thumb-link" href="publications/popcore/PopCore.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/popcore/thumbnail.png" alt="PopCore: Personal Fabrication of 3D Foamcore Models for Professional High-Quality Applications in Design and Architecture" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[2] PopCore: Personal Fabrication of 3D Foamcore Models for Professional High-Quality Applications in Design and Architecture</h3>
+              <div class="pub-authors"><a href="https://www.muhammad-abdullah.com/" target="_blank" rel="noopener">Muhammad Abdullah</a>, <a href="https://www.laurenzseidel.com/" target="_blank" rel="noopener">Laurenz Seidel</a>, Ben Wernicke, <a href="https://www.linkedin.com/in/mgou/" target="_blank" rel="noopener">Mehdi Gouasmi</a>, Anton Hackl, Thomas Kern, <a href="https://conradlempert.de/" target="_blank" rel="noopener">Conrad Lempert</a>, Clara Lempert, <a href="https://davidbizer.com/" target="_blank" rel="noopener">David Bizer</a>, Wieland Storch, <strong>Chiao Fang</strong>, and <a href="https://patrickbaudisch.com/" target="_blank" rel="noopener">Patrick Baudisch</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 9th Annual ACM Symposium on Computational Fabrication">full paper at SCF 2024</span></div>
+              <div class="pub-links">
+                <a href="publications/popcore/PopCore.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="https://www.youtube.com/watch?v=Q8P47VxnNj0" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3639473.3665787" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub" id="flaticulation">
+            <a class="pub-thumb-link" href="publications/flaticulation/Flaticulation.pdf" target="_blank" rel="noopener" tabindex="-1"><img class="pub-thumb" src="publications/flaticulation/thumbnail.jpg" alt="Flaticulation: Laser Cutting Joints with Articulated Angles" loading="lazy"></a>
+            <div class="pub-body">
+              <h3 class="pub-title">[1] Flaticulation: Laser Cutting Joints with Articulated Angles</h3>
+              <div class="pub-authors"><strong>Chiao Fang</strong>, <a href="http://vivianchan.tw/" target="_blank" rel="noopener">Vivian Hsinyueh Chan</a>, and <a href="https://www.lungpancheng.tw/" target="_blank" rel="noopener">Lung-Pan Cheng</a>.</div>
+              <div class="pub-venue"><span title="Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology">full paper at UIST 2022</span></div>
+              <div class="pub-links">
+                <a href="publications/flaticulation/Flaticulation.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+                <a href="publications/flaticulation/Flaticulation_Teaser.mp4" target="_blank" rel="noopener"><i class="fa-regular fa-circle-play"></i>Video</a>
+                <a href="https://doi.org/10.1145/3526113.3545695" target="_blank" rel="noopener"><i class="ai ai-acmdl"></i>ACM DL</a>
+              </div>
+            </div>
+          </article>
+          <!-- PUBLICATIONS:END -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================================
+         PORTFOLIO
+         Each item is one <article class="card">. To add one, copy a card and edit it.
+           data-tags     which filter buttons show it (match the buttons' data-filter)
+           <template>    what opens when the card is clicked (text + extra photos);
+                         leave it out for a card without details
+           <a class="card" href="..."> instead of <article> = card links somewhere else
+         =================================================================== -->
+    <section id="portfolio" class="section parallax">
+      <div class="photo" style="background-image: url(images/backgrounds/portfolio_background.jpg); --overlay: rgba(255,255,255,.35)"></div>
+      <div class="container">
+        <h2 class="section-title"><span class="label">portfolio</span> <span class="sep">|</span> design+make</h2>
+        <p class="section-intro">I am passionate of designing and making a variety of things while exploring different materials and fabrication methods. Through this journey, I aquired knowledge on numerous techniques in fabrication, which is an amazing experience. Here is a display of some of the works though out my journey.</p>
+
+        <!-- The first button is selected when the page loads. "all" shows everything. -->
+        <div class="filters">
+          <button data-filter="selected">selected</button>
+          <button data-filter="lighting">lightings</button>
+          <button data-filter="design">various materials</button>
+          <button data-filter="woodwork">woodwork</button>
+          <button data-filter="other">other media</button>
+          <button data-filter="all">all</button>
+        </div>
+
+        <div class="grid">
+
+          <article class="card" data-tags="woodwork selected">
+            <img src="portfolio/steamer/featured.jpg" alt="" loading="lazy">
+            <h3>wooden steamer</h3>
+            <p>traditional Taiwanese Hakka-style wooden steamer with joinery</p>
+            <template>
+              <p>The moisture content changes drastically as the steamer is being used; the non-isotropic expansion of the wood must be addressed. Therefore, wood glue cannot be used. This traditional Taiwanese Hakka-style wooden steamer is made purely with traditional joinery techniques to allow the wood to expand and contract freely.</p>
+              <p>The tongues and grooves are formed using a set of skewed rabbet planes (斜口鉋), in additional to routers.</p>
+              <img src="portfolio/steamer/lid.jpg" alt="">
+              <img src="portfolio/steamer/inside.jpg" alt="">
+              <img src="portfolio/steamer/full.jpg" alt="">
+            </template>
+          </article>
+
+          <article class="card" data-tags="design selected lighting">
+            <img src="portfolio/tulip/featured.jpg" alt="" loading="lazy">
+            <h3>glowing tulip</h3>
+            <p>fluorescent acrylic, heat bending</p>
+            <template>
+              <img src="portfolio/tulip/mold.jpg" alt="">
+              <p>The fluorescent acrylic gives the tulip a glow when light shines through. The form is achieved by heat bending on a cross-jointed mold.</p>
+              <figure>
+                <img src="portfolio/tulip/prototype.jpg" alt="">
+                <figcaption>The first prototype to test the form.</figcaption>
+              </figure>
+            </template>
+          </article>
+
+          <article class="card" data-tags="selected lighting">
+            <img src="portfolio/origami_lightings/featured.jpg" alt="" loading="lazy">
+            <h3>origami lightings</h3>
+            <p>a series of lighting designs with papers and origami</p>
+            <template>
+              <p>This is a series of lighting designs with papers and origami.</p>
+              <img src="portfolio/origami_lightings/Oragami_Lampshade.jpg" alt="">
+              <img src="portfolio/origami_lightings/Cement_Lamp.jpg" alt="">
+              <img src="portfolio/origami_lightings/Night_Lamp.jpg" alt="">
+            </template>
+          </article>
+
+          <article class="card" data-tags="selected design">
+            <img src="portfolio/tote_bag/featured.jpg" alt="" loading="lazy">
+            <h3>tote bag</h3>
+            <p>tote bag with a vibrant and modern texture</p>
+            <template>
+              <p>The upper portion of the tote bag has textile with a vibrant and modern look while the bottom portion utilizes denim for durability and gives a rough texture in contrast. The denim is repurposed fabric from an old pair of jeans.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="selected woodwork lighting">
+            <img src="portfolio/kitchen_light/featured.jpg" alt="" loading="lazy">
+            <h3>kitchen ceiling light</h3>
+            <p>miter-jointed ceiling light inspired by Japanese windows (shoji)</p>
+            <template>
+              <p>This wooden ceiling light frame is made to fit the original opening of the ceiling for the lighting. It is inspired by Japanese shoji windows, with a sheet of paper as a diffuser, and features miter joints along with chamfered edges for a minimalistic aesthetic.</p>
+              <img src="portfolio/kitchen_light/diffuser.jpg" alt="">
+            </template>
+          </article>
+
+          <article class="card" data-tags="selected woodwork">
+            <img src="portfolio/umbrella_holder/featured.jpg" alt="" loading="lazy">
+            <h3>Umbrella Holder</h3>
+            <p>simplistic umbrella holder mounted on the wall without visible supports</p>
+            <template>
+              <p>Simplistic umbrella holder that mounts on the wall without visible support.</p>
+              <img src="portfolio/umbrella_holder/top.jpg" alt="">
+              <p>The umbrella holder consists of two pieces, held together with wooden dowels. The front piece has a slanted groove shaped with chisels. It could also be fabricated with table saw and a jig. The back piece can be screwed onto the wall before joining with the front, creating an invisible support.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="woodwork">
+            <img src="portfolio/nightstand/featured.jpg" alt="" loading="lazy">
+            <h3>nightstand</h3>
+            <p>nightstand made purely with wood joineries</p>
+          </article>
+
+          <article class="card" data-tags="selected design">
+            <img src="portfolio/apple_pencil/featured.jpg" alt="" loading="lazy">
+            <h3>Apple Pencil grip case</h3>
+            <p>aluminium case for 1st generation Apple pencil designed for better grip and balance</p>
+            <template>
+              <p>It is designed for better grip and balance and provides extra durability.</p>
+              <p>A 3D printed prototype was used to evaluate the design.</p>
+              <p>A checkered knurl was used to give better grip. The whole piece can be fabricated from a hexagonal aluminium bar. Notches were added to fit magnets. The final product is manufactured by a lathe factory.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="lighting">
+            <img src="portfolio/nightlight/featured.jpg" alt="" loading="lazy">
+            <h3>origami nightlight: smocking</h3>
+            <p>dimmable lamp with an intricate origami design</p>
+          </article>
+
+          <article class="card" data-tags="woodwork">
+            <img src="portfolio/laptop_stand/featured.jpg" alt="" loading="lazy">
+            <h3>laptop stand</h3>
+            <p>reclaimed-wood from an used chopping board</p>
+            <template>
+              <img src="portfolio/laptop_stand/a.jpg" alt="">
+              <img src="portfolio/laptop_stand/c.jpg" alt="">
+              <img src="portfolio/laptop_stand/b.jpg" alt="">
+              <p>This laptop stand is designed to fit my 15-inch laptop nicely. It is built with material from an used chopping board, which is hand-planed to get the flat and new surface. A Taiwanese curved plane is used to achieve the rounded edges and chamfers were added with a regular hand plane.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="selected design">
+            <img src="portfolio/earrings/featured.jpg" alt="" loading="lazy">
+            <h3>squirrel earrings</h3>
+            <p>electric-discharge-machined earrings inspired by squirrels on the campus</p>
+            <template>
+              <p>This project explored electric discharge machining (EDM). Wire-cut techniques was used to fabricate the copper/bronze earrings. The design was inspired by squirrels climbing trees on the campus.</p>
+              <img src="portfolio/earrings/process.jpg" alt="">
+              <img src="portfolio/earrings/earrings.jpg" alt="">
+              <p>The design is first prototyped with aluminium sheet metal. The final product is manufactured by a stack of copper and bronze sheet to save costs. They are polished to a hairline finish.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="lighting">
+            <img src="portfolio/cement_light/featured.jpg" alt="" loading="lazy">
+            <h3>cement lamp</h3>
+            <p>vintage-looking, oval-shaped cement lamp</p>
+            <template>
+              <p>It has an oval cement base and a vintage switch. The lamp is designed to have the lightbulb looked at directly.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="woodwork">
+            <img src="portfolio/bar/featured.jpg" alt="" loading="lazy">
+            <h3>kitchen bar</h3>
+            <p>my first woodworking project, part of a kitchen renovation</p>
+            <template>
+              <p>My first woodworking project, made during kitchen renovation. It has an open cabinet on one side and a seating space on the other.</p>
+            </template>
+          </article>
+
+          <article class="card" data-tags="lighting">
+            <img src="portfolio/lamp/featured.jpg" alt="" loading="lazy">
+            <h3>origami lamp: spiral</h3>
+            <p>the spiraled semitransparent paper creating a great-looking gradient</p>
+          </article>
+
+          <article class="card" data-tags="selected design">
+            <img src="portfolio/urban_jungle/featured.jpg" alt="" loading="lazy">
+            <h3>urban jungle</h3>
+            <p>cubic bonsai with plants sprouting from gaps between tiles</p>
+            <template>
+              <img src="portfolio/urban_jungle/inspiration.jpg" alt="">
+              <p>This project is inspired from grass sprouting between rock tiles and moss growing on edges of bricks.</p>
+              <img src="portfolio/urban_jungle/IMG_2415.jpg" alt="">
+              <p>The cement was molded with the inside occupied by a smaller styrofoam cube. The inner cube is later dissovled with acetone to create a chamber to contain soil.</p>
+              <img src="portfolio/urban_jungle/IMG_2512.jpg" alt="">
+            </template>
+          </article>
+
+          <article class="card" data-tags="lighting">
+            <img src="portfolio/lampshade/featured.jpg" alt="" loading="lazy">
+            <h3>origami lampshade: smocking</h3>
+            <p>lampshade made of a single piece of folded paper</p>
+            <template>
+              <p>This lamp shade is mainly constructed by a single piece of paper folded and fixed between two pieces of laser cutted wood.</p>
+            </template>
+          </article>
+
+          <a class="card" data-tags="other" href="https://youtu.be/fLbicR5KQM0" target="_blank" rel="noopener">
+            <img src="portfolio/fdhs_mv/featured.jpg" alt="" loading="lazy">
+            <h3>encounter: music video</h3>
+            <p>music video of high school graduation song</p>
+          </a>
+
+          <article class="card" data-tags="other">
+            <img src="portfolio/starry_night/featured.jpg" alt="" loading="lazy">
+            <h3>starry night</h3>
+            <p>fish-eye-view of the nightsky in the wilds (print from rubber board)</p>
+            <template>
+              <p>Print from rubber board. A fish-eye-view of the nightsky in the wilds.</p>
+            </template>
+          </article>
+
+          <a class="card" data-tags="other" href="https://youtu.be/3ac42QjZFzI" target="_blank" rel="noopener">
+            <img src="portfolio/shadow/featured.jpg" alt="" loading="lazy">
+            <h3>shadow, let’s dance</h3>
+            <p>dance-off between dancer and her shadow (videography+animation)</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">© 2026 Chiao Fang</footer>
+
+  <!-- pop-up for portfolio items (filled in by assets/site.js) -->
+  <dialog id="lightbox">
+    <button class="lb-close" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lb-body"></div>
+  </dialog>
+
+</body>
+</html>
