@@ -28,7 +28,8 @@ Either way takes about a minute to appear on the site.
 - **On your computer:** edit the files, then commit and push to `main` (e.g. with GitHub Desktop, or
   `git add -A && git commit -m "…" && git push`).
 
-You can follow each publish in the repo's **Actions** tab.
+You can follow each publish in the repo's **Actions** tab. If one ever fails, start a fresh one there with
+**Run workflow** (on "Publish site"); don't use *Re-run*, which can't recover a failed deploy.
 
 **Photos:** upload full-size originals. When publishing, `tools/optimize-images.mjs` makes web-sized copies
 (about 800px for cards and thumbnails, 1800px for pop-up photos) and the published page uses those, so the site
