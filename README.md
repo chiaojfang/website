@@ -19,6 +19,7 @@ images/               site-wide images: avatar, logo, favicons, section backgrou
 assets/style.css      the look (colours, fonts, nav bar sizes at the top)
 assets/site.js        behaviour: filters, pop-up, scroll animations (no content)
 tools/build.mjs       builds the publication list and portfolio cards into index.html
+tools/optimize-images.mjs  makes web-sized image copies when publishing (no need to run it yourself)
 ```
 
 ## Making a change go live
@@ -28,6 +29,10 @@ Either way takes about a minute to appear on the site.
   `git add -A && git commit -m "…" && git push`).
 
 You can follow each publish in the repo's **Actions** tab.
+
+**Photos:** upload full-size originals. When publishing, `tools/optimize-images.mjs` makes web-sized copies
+(about 800px for cards and thumbnails, 1800px for pop-up photos) and the published page uses those, so the site
+stays fast. The repo keeps your originals, and previewing on your computer shows the originals.
 
 ## Everyday tasks
 

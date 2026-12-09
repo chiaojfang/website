@@ -1,6 +1,7 @@
 # Publishes the site to GitHub Pages on every push to main.
 # Before publishing it rebuilds the publication list and portfolio cards from
-# publications.bib and portfolio.bib, so editing those (even on github.com) is enough.
+# publications.bib and portfolio.bib, so editing those (even on github.com) is enough,
+# and makes web-sized copies of the images (the repo keeps the full-size originals).
 name: Publish site
 
 on:
@@ -30,6 +31,11 @@ jobs:
           node-version: 22
       - name: Build the publication list and portfolio cards
         run: node tools/build.mjs
+      - name: Make web-sized copies of the images
+        run: |
+          npm install --no-save --no-package-lock --silent sharp@0.35
+          node tools/optimize-images.mjs
+          rm -rf node_modules
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -19,11 +19,11 @@ import { renderMarkdown } from './markdown.mjs';
 const MY_NAMES = ['Chiao Fang'];   // shown in bold in author lists
 const DEFAULT_KIND = 'full paper'; // venue line reads "full paper at UIST 2026"; per paper: kind = {poster}
 
-// Link buttons under each paper, in this order: [bib field, label, icon]
+// Link buttons under each paper, in this order: [bib field, label, Font Awesome icon]
 const LINKS = [
-  ['talk', 'Talk', 'fa-solid fa-person-chalkboard'],
   ['pdf', 'Paper', 'fa-regular fa-file-pdf'],
   ['video', 'Video', 'fa-regular fa-circle-play'],
+  ['talk', 'Talk', 'fa-solid fa-tv'],
   ['slides', 'Slides', 'fa-regular fa-file-powerpoint'],
   ['poster', 'Poster', 'fa-regular fa-image'],
   ['code', 'Code', 'fa-brands fa-github'],

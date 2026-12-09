@@ -74,7 +74,11 @@
     body.replaceChildren();
     if (title) body.append(Object.assign(document.createElement('h3'), { textContent: title.textContent }));
     if (summary) body.append(Object.assign(document.createElement('p'), { className: 'lb-summary', innerHTML: summary.innerHTML }));
-    if (img) body.append(img.cloneNode());
+    if (img) {
+      const big = img.cloneNode();
+      if (img.dataset.full) big.src = img.dataset.full;   // larger copy on the published site
+      body.append(big);
+    }
     if (details) body.append(details.content.cloneNode(true));
     $$('img', body).forEach(i => { i.loading = 'lazy'; });
     dialog.showModal();
