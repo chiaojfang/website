@@ -1,23 +1,24 @@
 # Chiao Fang — personal website
 
 A plain HTML site with no framework. Everything you see is written directly in `index.html`, except the
-publication list, which a small script builds from `publications.bib`.
+publication list and the portfolio cards, which a small script builds from `publications.bib` and `portfolio.bib`.
 
 Live at **https://chiaojfang.github.io/website/**. Every push to `main` publishes it via GitHub Pages
-(see `.github/workflows/pages.yml`), and that step also rebuilds the publication list.
+(see `.github/workflows/pages.yml`), and that step also rebuilds the publication list and portfolio cards.
 
 ## What's where
 ```
 index.html            all page content (edit this)
 publications.bib      your papers (edit this)
+portfolio.bib         your portfolio items (edit this)
 coauthors.txt         co-authors' websites, used to link their names
 files/CV.pdf          your CV (replace this)
 publications/<paper>/ thumbnail + PDF (+ video) for each paper
-portfolio/<project>/  photos for each portfolio item
+portfolio/<project>/  featured.jpg + photos (+ optional details.md) for each portfolio item
 images/               site-wide images: avatar, logo, favicons, section backgrounds
 assets/style.css      the look (colours, fonts, nav bar sizes at the top)
 assets/site.js        behaviour: filters, pop-up, scroll animations (no content)
-tools/bib2html.mjs    publications.bib + coauthors.txt → publication list in index.html
+tools/build.mjs       builds the publication list and portfolio cards into index.html
 ```
 
 ## Making a change go live
@@ -49,14 +50,14 @@ Replace `files/CV.pdf` with the new file, keeping the same name.
 4. Commit and push. Publishing rebuilds the list automatically.
 
 Papers are sorted newest year first; same-year papers keep their order in the .bib file. Numbers like [6] are
-assigned automatically, and your name is bolded (set in `MY_NAMES` at the top of `tools/bib2html.mjs`).
+assigned automatically, and your name is bolded (set in `MY_NAMES` at the top of `tools/build.mjs`).
 
-To see the new list on your computer before pushing, run
+To see the result on your computer before pushing, run
 ```bash
-node tools/bib2html.mjs
+node tools/build.mjs
 ```
-It rewrites only the part of `index.html` between `<!-- PUBLICATIONS:START -->` and `<!-- PUBLICATIONS:END -->`,
-and warns you about missing thumbnail/PDF files or names in `coauthors.txt` that match no author.
+It rewrites only the generated parts of `index.html` (between the `…:START` / `…:END` comments) and warns you
+about missing files, names in `coauthors.txt` that match no author, or portfolio folders without an entry.
 
 ### Link a co-author's name to their website
 Add a line `Name = https://…` to `coauthors.txt`, with the name written as in `publications.bib`. Linked names look
@@ -66,14 +67,38 @@ like normal text in the author list (no bold, no underline).
 Edit the `ABOUT` section of `index.html` (marked with a big comment).
 
 ### Add a portfolio item
-In the `PORTFOLIO` section of `index.html`, copy one `<article class="card">…</article>` block and change it:
-- `data-tags="woodwork selected"`: which filter buttons show it. Tags must match the buttons' `data-filter`.
-- the `<img>`, `<h3>` title, and `<p>` one-line summary shown on the card.
-- `<template>…</template>`: what pops up when the card is clicked (paragraphs, more `<img>`s, `<figure>` with
-  `<figcaption>`). Leave it out if there's nothing more to show.
-- To make a card link somewhere instead (e.g. YouTube), use `<a class="card" href="…">` like the last card.
+1. Make a folder `portfolio/<key>/` with `featured.jpg` (the card photo) and any other photos.
+2. Add an entry to `portfolio.bib` (items appear in the file's order):
+   ```bibtex
+   @project{<key>,
+     title   = {wooden steamer},
+     summary = {traditional Taiwanese Hakka-style wooden steamer with joinery},
+     tags    = {woodwork, selected},
+     details = {First paragraph of the pop-up.
 
-Put the photos in `portfolio/<project>/`.
+                Second paragraph.},
+   }
+   ```
+   - `tags` decide which filter buttons show it (`selected`, `lighting`, `design`, `woodwork`, `other`).
+   - The pop-up shows `details`, then every photo in the folder except `featured.*`, by file name.
+     `photos = {b.jpg, a.jpg}` picks and orders them.
+   - `link = {https://…}` makes the card open a link instead (like the YouTube cards).
+   - `hidden = {true}` keeps the entry but hides it.
+3. Commit and push.
+
+**Fancier pop-ups:** add `portfolio/<key>/details.md`. It replaces `details`/`photos` and lets you mix text and
+photos in any order:
+```markdown
+![](mold.jpg)
+
+The fluorescent acrylic gives the tulip a glow when light shines through.
+
+![The first prototype to test the form.](prototype.jpg)
+```
+A photo line with text in the `[ ]` gets that text as a caption. Also supported: `# headings`, `- lists`,
+`**bold**`, `*italic*`, `[links](https://…)`, `.mp4` videos, and raw HTML such as a YouTube `<iframe>`.
+
+The filter buttons themselves are plain HTML in the `PORTFOLIO` section of `index.html`.
 
 ### Backgrounds and the "swipe up" effect
 Each section starts with `<div class="photo" style="background-image: url(…)">`. Change the path to change the photo.
@@ -90,9 +115,3 @@ Open `index.html` in a browser, or to see it exactly as it will be served:
 python3 -m http.server 8000
 ```
 and go to http://localhost:8000.
-
-## Later: moving to chiaofang.tw
-The domain's DNS is currently managed by Netlify and also holds the iCloud email records for @chiaofang.tw
-(MX, SPF, Apple verification, DKIM). When switching, change only the website records (apex A records to GitHub
-Pages' IPs, `www` CNAME to `chiaojfang.github.io`) and set the custom domain in the repo's Pages settings; keep the
-email records exactly as they are.

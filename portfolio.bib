@@ -1,0 +1,160 @@
+% ============================================================================
+%  Portfolio items shown on the website, in this order.
+%
+%  To add an item:
+%    1. Make a folder portfolio/<key>/ with featured.jpg (the card photo) and any
+%       other photos for the pop-up.
+%    2. Add an entry like the ones below; the key after "@project" is the folder name.
+%    3. Commit and push (or run  node tools/build.mjs  to preview locally).
+%
+%  Fields:
+%    title    = {…}                card title
+%    summary  = {…}                one line under the title
+%    tags     = {woodwork, selected}   which filter buttons show it
+%                                  (selected, lighting, design, woodwork, other)
+%    details  = {…}                pop-up text; leave a blank line between paragraphs
+%    photos   = {a.jpg, b.jpg}     pop-up photos and their order
+%                                  (default: every photo in the folder except
+%                                  featured.*, sorted by file name)
+%    link     = {https://…}        card opens this link instead of a pop-up
+%    image    = {path}             card photo, if not portfolio/<key>/featured.jpg
+%    hidden   = {true}             keep the entry but don't show it
+%
+%  For a fancier pop-up, add portfolio/<key>/details.md. It replaces details and
+%  photos, and lets you mix text and photos in any order, add captions
+%  (![caption](photo.jpg)), headings (#), lists (-), links ([text](url)) or
+%  raw HTML such as a YouTube <iframe>.
+% ============================================================================
+
+@project{steamer,
+  title   = {wooden steamer},
+  summary = {traditional Taiwanese Hakka-style wooden steamer with joinery},
+  tags    = {woodwork, selected},
+  details = {The moisture content changes drastically as the steamer is being used; the non-isotropic expansion of the wood must be addressed. Therefore, wood glue cannot be used. This traditional Taiwanese Hakka-style wooden steamer is made purely with traditional joinery techniques to allow the wood to expand and contract freely.
+
+             The tongues and grooves are formed using a set of skewed rabbet planes (斜口鉋), in additional to routers.},
+  photos  = {lid.jpg, inside.jpg, full.jpg},
+}
+
+@project{tulip,
+  title   = {glowing tulip},
+  summary = {fluorescent acrylic, heat bending},
+  tags    = {design, selected, lighting},
+}
+
+@project{origami_lightings,
+  title   = {origami lightings},
+  summary = {a series of lighting designs with papers and origami},
+  tags    = {selected, lighting},
+  details = {This is a series of lighting designs with papers and origami.},
+  photos  = {Oragami_Lampshade.jpg, Cement_Lamp.jpg, Night_Lamp.jpg},
+}
+
+@project{tote_bag,
+  title   = {tote bag},
+  summary = {tote bag with a vibrant and modern texture},
+  tags    = {selected, design},
+  details = {The upper portion of the tote bag has textile with a vibrant and modern look while the bottom portion utilizes denim for durability and gives a rough texture in contrast. The denim is repurposed fabric from an old pair of jeans.},
+}
+
+@project{kitchen_light,
+  title   = {kitchen ceiling light},
+  summary = {miter-jointed ceiling light inspired by Japanese windows (shoji)},
+  tags    = {selected, woodwork, lighting},
+  details = {This wooden ceiling light frame is made to fit the original opening of the ceiling for the lighting. It is inspired by Japanese shoji windows, with a sheet of paper as a diffuser, and features miter joints along with chamfered edges for a minimalistic aesthetic.},
+}
+
+@project{umbrella_holder,
+  title   = {Umbrella Holder},
+  summary = {simplistic umbrella holder mounted on the wall without visible supports},
+  tags    = {selected, woodwork},
+}
+
+@project{nightstand,
+  title   = {nightstand},
+  summary = {nightstand made purely with wood joineries},
+  tags    = {woodwork},
+}
+
+@project{apple_pencil,
+  title   = {Apple Pencil grip case},
+  summary = {aluminium case for 1st generation Apple pencil designed for better grip and balance},
+  tags    = {selected, design},
+  details = {It is designed for better grip and balance and provides extra durability.
+
+             A 3D printed prototype was used to evaluate the design.
+
+             A checkered knurl was used to give better grip. The whole piece can be fabricated from a hexagonal aluminium bar. Notches were added to fit magnets. The final product is manufactured by a lathe factory.},
+}
+
+@project{nightlight,
+  title   = {origami nightlight: smocking},
+  summary = {dimmable lamp with an intricate origami design},
+  tags    = {lighting},
+}
+
+@project{laptop_stand,
+  title   = {laptop stand},
+  summary = {reclaimed-wood from an used chopping board},
+  tags    = {woodwork},
+}
+
+@project{earrings,
+  title   = {squirrel earrings},
+  summary = {electric-discharge-machined earrings inspired by squirrels on the campus},
+  tags    = {selected, design},
+}
+
+@project{cement_light,
+  title   = {cement lamp},
+  summary = {vintage-looking, oval-shaped cement lamp},
+  tags    = {lighting},
+  details = {It has an oval cement base and a vintage switch. The lamp is designed to have the lightbulb looked at directly.},
+}
+
+@project{bar,
+  title   = {kitchen bar},
+  summary = {my first woodworking project, part of a kitchen renovation},
+  tags    = {woodwork},
+  details = {My first woodworking project, made during kitchen renovation. It has an open cabinet on one side and a seating space on the other.},
+}
+
+@project{lamp,
+  title   = {origami lamp: spiral},
+  summary = {the spiraled semitransparent paper creating a great-looking gradient},
+  tags    = {lighting},
+}
+
+@project{urban_jungle,
+  title   = {urban jungle},
+  summary = {cubic bonsai with plants sprouting from gaps between tiles},
+  tags    = {selected, design},
+}
+
+@project{lampshade,
+  title   = {origami lampshade: smocking},
+  summary = {lampshade made of a single piece of folded paper},
+  tags    = {lighting},
+  details = {This lamp shade is mainly constructed by a single piece of paper folded and fixed between two pieces of laser cutted wood.},
+}
+
+@project{fdhs_mv,
+  title   = {encounter: music video},
+  summary = {music video of high school graduation song},
+  tags    = {other},
+  link    = {https://youtu.be/fLbicR5KQM0},
+}
+
+@project{starry_night,
+  title   = {starry night},
+  summary = {fish-eye-view of the nightsky in the wilds (print from rubber board)},
+  tags    = {other},
+  details = {Print from rubber board. A fish-eye-view of the nightsky in the wilds.},
+}
+
+@project{shadow,
+  title   = {shadow, let’s dance},
+  summary = {dance-off between dancer and her shadow (videography+animation)},
+  tags    = {other},
+  link    = {https://youtu.be/3ac42QjZFzI},
+}

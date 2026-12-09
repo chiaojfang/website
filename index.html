@@ -70,8 +70,8 @@
 
     <!-- ===================================================================
          PUBLICATIONS
-         The list is generated from publications.bib — don't edit it here.
-         After changing publications.bib, run:   node tools/bib2html.mjs
+         The list is generated from publications.bib (+ coauthors.txt); don't edit it here.
+         Commit and push, or run  node tools/build.mjs  to preview.
          =================================================================== -->
     <section id="publications" class="section">
       <div class="photo" style="background-image: url(images/backgrounds/background_low.png); background-position: center top"></div>
@@ -171,11 +171,9 @@
 
     <!-- ===================================================================
          PORTFOLIO
-         Each item is one <article class="card">. To add one, copy a card and edit it.
-           data-tags     which filter buttons show it (match the buttons' data-filter)
-           <template>    what opens when the card is clicked (text + extra photos);
-                         leave it out for a card without details
-           <a class="card" href="..."> instead of <article> = card links somewhere else
+         The cards are generated from portfolio.bib (+ portfolio/<item>/details.md for
+         richer pop-ups); don't edit them here. The intro text and filter buttons are
+         plain HTML. Commit and push, or run  node tools/build.mjs  to preview.
          =================================================================== -->
     <section id="portfolio" class="section parallax">
       <div class="photo" style="background-image: url(images/backgrounds/portfolio_background.jpg); --overlay: rgba(255,255,255,.35)"></div>
@@ -194,7 +192,7 @@
         </div>
 
         <div class="grid">
-
+          <!-- PORTFOLIO:START -->
           <article class="card" data-tags="woodwork selected">
             <img src="portfolio/steamer/featured.jpg" alt="" loading="lazy">
             <h3>wooden steamer</h3>
@@ -202,9 +200,9 @@
             <template>
               <p>The moisture content changes drastically as the steamer is being used; the non-isotropic expansion of the wood must be addressed. Therefore, wood glue cannot be used. This traditional Taiwanese Hakka-style wooden steamer is made purely with traditional joinery techniques to allow the wood to expand and contract freely.</p>
               <p>The tongues and grooves are formed using a set of skewed rabbet planes (斜口鉋), in additional to routers.</p>
-              <img src="portfolio/steamer/lid.jpg" alt="">
-              <img src="portfolio/steamer/inside.jpg" alt="">
-              <img src="portfolio/steamer/full.jpg" alt="">
+              <img src="portfolio/steamer/lid.jpg" alt="" loading="lazy">
+              <img src="portfolio/steamer/inside.jpg" alt="" loading="lazy">
+              <img src="portfolio/steamer/full.jpg" alt="" loading="lazy">
             </template>
           </article>
 
@@ -213,12 +211,9 @@
             <h3>glowing tulip</h3>
             <p>fluorescent acrylic, heat bending</p>
             <template>
-              <img src="portfolio/tulip/mold.jpg" alt="">
+              <img src="portfolio/tulip/mold.jpg" alt="" loading="lazy">
               <p>The fluorescent acrylic gives the tulip a glow when light shines through. The form is achieved by heat bending on a cross-jointed mold.</p>
-              <figure>
-                <img src="portfolio/tulip/prototype.jpg" alt="">
-                <figcaption>The first prototype to test the form.</figcaption>
-              </figure>
+              <figure><img src="portfolio/tulip/prototype.jpg" alt="The first prototype to test the form." loading="lazy"><figcaption>The first prototype to test the form.</figcaption></figure>
             </template>
           </article>
 
@@ -228,9 +223,9 @@
             <p>a series of lighting designs with papers and origami</p>
             <template>
               <p>This is a series of lighting designs with papers and origami.</p>
-              <img src="portfolio/origami_lightings/Oragami_Lampshade.jpg" alt="">
-              <img src="portfolio/origami_lightings/Cement_Lamp.jpg" alt="">
-              <img src="portfolio/origami_lightings/Night_Lamp.jpg" alt="">
+              <img src="portfolio/origami_lightings/Oragami_Lampshade.jpg" alt="" loading="lazy">
+              <img src="portfolio/origami_lightings/Cement_Lamp.jpg" alt="" loading="lazy">
+              <img src="portfolio/origami_lightings/Night_Lamp.jpg" alt="" loading="lazy">
             </template>
           </article>
 
@@ -249,7 +244,7 @@
             <p>miter-jointed ceiling light inspired by Japanese windows (shoji)</p>
             <template>
               <p>This wooden ceiling light frame is made to fit the original opening of the ceiling for the lighting. It is inspired by Japanese shoji windows, with a sheet of paper as a diffuser, and features miter joints along with chamfered edges for a minimalistic aesthetic.</p>
-              <img src="portfolio/kitchen_light/diffuser.jpg" alt="">
+              <img src="portfolio/kitchen_light/diffuser.jpg" alt="" loading="lazy">
             </template>
           </article>
 
@@ -259,7 +254,7 @@
             <p>simplistic umbrella holder mounted on the wall without visible supports</p>
             <template>
               <p>Simplistic umbrella holder that mounts on the wall without visible support.</p>
-              <img src="portfolio/umbrella_holder/top.jpg" alt="">
+              <img src="portfolio/umbrella_holder/top.jpg" alt="" loading="lazy">
               <p>The umbrella holder consists of two pieces, held together with wooden dowels. The front piece has a slanted groove shaped with chisels. It could also be fabricated with table saw and a jig. The back piece can be screwed onto the wall before joining with the front, creating an invisible support.</p>
             </template>
           </article>
@@ -292,9 +287,9 @@
             <h3>laptop stand</h3>
             <p>reclaimed-wood from an used chopping board</p>
             <template>
-              <img src="portfolio/laptop_stand/a.jpg" alt="">
-              <img src="portfolio/laptop_stand/c.jpg" alt="">
-              <img src="portfolio/laptop_stand/b.jpg" alt="">
+              <img src="portfolio/laptop_stand/a.jpg" alt="" loading="lazy">
+              <img src="portfolio/laptop_stand/c.jpg" alt="" loading="lazy">
+              <img src="portfolio/laptop_stand/b.jpg" alt="" loading="lazy">
               <p>This laptop stand is designed to fit my 15-inch laptop nicely. It is built with material from an used chopping board, which is hand-planed to get the flat and new surface. A Taiwanese curved plane is used to achieve the rounded edges and chamfers were added with a regular hand plane.</p>
             </template>
           </article>
@@ -305,8 +300,8 @@
             <p>electric-discharge-machined earrings inspired by squirrels on the campus</p>
             <template>
               <p>This project explored electric discharge machining (EDM). Wire-cut techniques was used to fabricate the copper/bronze earrings. The design was inspired by squirrels climbing trees on the campus.</p>
-              <img src="portfolio/earrings/process.jpg" alt="">
-              <img src="portfolio/earrings/earrings.jpg" alt="">
+              <img src="portfolio/earrings/process.jpg" alt="" loading="lazy">
+              <img src="portfolio/earrings/earrings.jpg" alt="" loading="lazy">
               <p>The design is first prototyped with aluminium sheet metal. The final product is manufactured by a stack of copper and bronze sheet to save costs. They are polished to a hairline finish.</p>
             </template>
           </article>
@@ -340,11 +335,11 @@
             <h3>urban jungle</h3>
             <p>cubic bonsai with plants sprouting from gaps between tiles</p>
             <template>
-              <img src="portfolio/urban_jungle/inspiration.jpg" alt="">
+              <img src="portfolio/urban_jungle/inspiration.jpg" alt="" loading="lazy">
               <p>This project is inspired from grass sprouting between rock tiles and moss growing on edges of bricks.</p>
-              <img src="portfolio/urban_jungle/IMG_2415.jpg" alt="">
+              <img src="portfolio/urban_jungle/IMG_2415.jpg" alt="" loading="lazy">
               <p>The cement was molded with the inside occupied by a smaller styrofoam cube. The inner cube is later dissovled with acetone to create a chamber to contain soil.</p>
-              <img src="portfolio/urban_jungle/IMG_2512.jpg" alt="">
+              <img src="portfolio/urban_jungle/IMG_2512.jpg" alt="" loading="lazy">
             </template>
           </article>
 
@@ -377,7 +372,7 @@
             <h3>shadow, let’s dance</h3>
             <p>dance-off between dancer and her shadow (videography+animation)</p>
           </a>
-
+          <!-- PORTFOLIO:END -->
         </div>
       </div>
     </section>

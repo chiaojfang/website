@@ -4,7 +4,7 @@
 # written as in publications.bib (e.g. "Horatio Montero Hamkins", not "Horatio Hamkins").
 #
 # Format:   Name = URL          (lines starting with # are ignored)
-# After editing, run:  node tools/bib2html.mjs
+# After editing, commit and push (or run  node tools/build.mjs  to preview locally).
 
 
 # --- personal websites

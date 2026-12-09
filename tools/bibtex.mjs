@@ -1,5 +1,5 @@
-// bibtex.mjs — a small, dependency-free BibTeX reader (used by bib2html.mjs).
-// You should not need to edit this file. Edit publications.bib, then run: node tools/bib2html.mjs
+// bibtex.mjs — a small, dependency-free BibTeX reader (used by build.mjs).
+// You should not need to edit this file.
 
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 
@@ -102,7 +102,8 @@ function parseFields(text, strings) {
       if (text[i] === '#') { i++; continue; }
       break;
     }
-    out[name] = value.replace(/\s+/g, ' ').trim();
+    // collapse whitespace, but keep blank lines as paragraph breaks ("\n\n")
+    out[name] = value.split(/\n[ \t]*\n/).map(p => p.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n\n');
   }
   return out;
 }

@@ -232,6 +232,13 @@ a.card > h3::after { content: "\f35d"; font: 900 .7em "Font Awesome 6 Free"; mar
 .lb-body p { margin: 0; line-height: 1.7; }
 .lb-body img { width: 100%; }
 .lb-body figure { margin: 0; }
+/* extras that a portfolio/<item>/details.md can contain */
+.lb-body h4 { font-size: 1.15rem; font-weight: 700; margin-top: 8px; }
+.lb-body h5, .lb-body h6 { font-size: 1rem; font-weight: 700; margin: 0; }
+.lb-body ul, .lb-body ol { margin: 0; padding-left: 1.4em; line-height: 1.7; }
+.lb-body video, .lb-body iframe { width: 100%; display: block; }
+.lb-body iframe { aspect-ratio: 16 / 9; height: auto; border: 0; }
+.lb-body code { font-size: .9em; background: var(--bg-alt); padding: 1px 5px; border-radius: 4px; }
 .lb-body figcaption { font-size: .88rem; color: var(--muted); margin-top: 6px; }
 @media (max-width: 640px) { .lb-body { padding: 20px; } }
 
