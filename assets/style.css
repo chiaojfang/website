@@ -43,6 +43,12 @@ button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+/* iPhone in landscape: photos run edge to edge (viewport-fit=cover in index.html),
+   but text keeps clear of the notch. env(...) is 0 everywhere else. */
+.container {
+  padding-left: max(24px, env(safe-area-inset-left));
+  padding-right: max(24px, env(safe-area-inset-right));
+}
 
 /* ------------------------------------------------------------------ header */
 
@@ -79,7 +85,7 @@ button { font: inherit; color: inherit; }
   .menu-toggle { display: block; }
   .nav-links {
     display: none; position: absolute; top: var(--header-h); left: 0; right: 0;
-    flex-direction: column; padding: 8px 16px 16px;
+    flex-direction: column; padding: 8px max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left));
     background: var(--header-bg); box-shadow: 0 12px 24px rgba(0, 0, 0, .1);
   }
   .site-header.open .nav-links { display: flex; }
@@ -87,15 +93,18 @@ button { font: inherit; color: inherit; }
 }
 
 /* ------------------------------------------------------------------ sections + the "swipe up" parallax
-   Each section's <div class="photo"> is pinned to the screen (position: fixed)
-   and clipped to its section, so the section slides up over a still photo.
-   Unlike background-attachment: fixed, this also works on iPhones. */
+   In a .parallax section the photo stays still on screen while the section slides over it.
+   How: the <div class="photo"> becomes a track reaching one screen above and below its
+   section, and the photo inside it (::after) is sticky, so it holds still at the top of the
+   screen; the section clips it. (Not position: fixed, which iOS 26 Safari stops drawing
+   above its floating toolbar, leaving a white strip at the bottom.) */
 
 .section {
   position: relative;
   padding: 110px 0;
   background: var(--bg);
-  clip-path: inset(0);
+  clip-path: inset(0);   /* own layer, so the photo (z-index -1) sits above the section's background */
+  overflow: clip;        /* the photo track reaching past the section adds no extra scrolling */
 }
 #publications { background: var(--bg-alt); padding-top: 72px; }
 
@@ -106,13 +115,35 @@ button { font: inherit; color: inherit; }
   background-repeat: no-repeat;
   pointer-events: none;
 }
-.section.parallax > .photo {
-  position: fixed; top: 0; bottom: auto;
-  height: 100vh; height: 100lvh;
-}
 .photo::before {           /* optional tint, e.g. style="--overlay: rgba(0,0,0,.3)" */
   content: ""; position: absolute; inset: 0;
   background: var(--overlay, transparent);
+}
+
+.section.parallax > .photo {          /* the track: draws nothing itself */
+  --photo-h: 100vh;
+  top: calc(-1 * var(--photo-h)); bottom: calc(-1 * var(--photo-h));
+  background-size: 0 0;
+}
+@supports (height: 100lvh) {
+  .section.parallax > .photo { --photo-h: 100lvh; }
+}
+@supports (-webkit-touch-callout: none) {   /* iPhone/iPad: the page also shows under Safari's bottom toolbar */
+  .section.parallax > .photo { --photo-h: calc(100lvh + 80px); }
+}
+.section.parallax > .photo::after,    /* the screen-sized photo */
+.section.parallax > .photo::before {  /* and its tint */
+  content: ""; display: block;
+  position: sticky; inset: 0 auto auto auto;
+  height: var(--photo-h);
+}
+.section.parallax > .photo::after {
+  background-image: inherit; background-position: inherit;
+  background-size: cover; background-repeat: no-repeat;
+}
+.section.parallax > .photo::before {
+  z-index: 1;
+  margin-bottom: calc(-1 * var(--photo-h));
 }
 
 /* Katakura-style section headings: "publications | on Fabrication" */
@@ -214,7 +245,7 @@ a.card > h3::after { content: "\f35d"; font: 900 .7em "Font Awesome 6 Free"; mar
 
 /* pop-up for portfolio items */
 #lightbox {
-  width: min(920px, calc(100% - 32px)); max-height: calc(100vh - 48px);
+  width: min(920px, calc(100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right))); max-height: calc(100vh - 48px);
   padding: 0; border: 0; border-radius: 12px; overflow: auto;
   background: var(--card); color: var(--text); box-shadow: 0 30px 80px rgba(0, 0, 0, .4);
 }
@@ -244,7 +275,7 @@ a.card > h3::after { content: "\f35d"; font: 900 .7em "Font Awesome 6 Free"; mar
 
 /* ------------------------------------------------------------------ footer */
 
-.site-footer { max-width: 1140px; margin: 0 auto; padding: 36px 24px; color: var(--muted); }
+.site-footer { max-width: 1140px; margin: 0 auto; padding: 36px max(24px, env(safe-area-inset-right)) 36px max(24px, env(safe-area-inset-left)); color: var(--muted); }
 
 /* ------------------------------------------------------------------ content rises in as you scroll
    assets/site.js adds the "reveal" class automatically. */

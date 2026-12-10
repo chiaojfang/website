@@ -3,7 +3,7 @@
 A plain HTML site with no framework. Everything you see is written directly in `index.html`, except the
 publication list and the portfolio cards, which a small script builds from `publications.bib` and `portfolio.bib`.
 
-Live at **https://chiaojfang.github.io/website/**. Every push to `main` publishes it via GitHub Pages
+Live at **https://www.chiaofang.tw/**. Every push to `main` publishes it via GitHub Pages
 (see `.github/workflows/pages.yml`), and that step also rebuilds the publication list and portfolio cards.
 
 ## What's where
