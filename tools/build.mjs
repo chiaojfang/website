@@ -132,7 +132,11 @@ function pubHTML(e, number) {
   const primary = f.pdf || f.project || (f.doi ? `https://doi.org/${f.doi}` : f.url);
   const thumb = thumbHTML(f.thumbnail, title);
   const longVenue = latexToUnicode(f.booktitle || f.journal || '');
-  const award = f.award ? ` <span class="award"><i class="fa-solid fa-award"></i> ${esc(latexToUnicode(f.award))}</span>` : '';
+  // award = {Best Demo at UIST 2022}  → a chip after the venue; several awards: separate with ;
+  // (one award sits on the venue line; several start on a new line below it)
+  const awards = (f.award || '').split(';').map(a => latexToUnicode(a).trim()).filter(Boolean);
+  const award = awards.map(a => `<span class="award"><i class="fa-solid fa-award"></i>${esc(a)}</span>`).join('');
+  const venueClass = awards.length > 1 ? 'pub-venue many-awards' : 'pub-venue';
 
   return [
     `<article class="pub" id="${esc(e.key)}">`,
@@ -140,7 +144,7 @@ function pubHTML(e, number) {
     `  <div class="pub-body">`,
     `    <h3 class="pub-title">[${number}] ${esc(title)}</h3>`,
     `    <div class="pub-authors">${authorsHTML(f)}.</div>`,
-    `    <div class="pub-venue"><span title="${esc(longVenue)}">${esc(venueOf(f))}</span>${award}</div>`,
+    `    <div class="${venueClass}"><span title="${esc(longVenue)}">${esc(venueOf(f))}</span>${award}</div>`,
     `    <div class="pub-links">`,
     ...links.map(l => `      ${l}`),
     `    </div>`,

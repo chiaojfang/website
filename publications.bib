@@ -20,7 +20,8 @@
 %                (default: "full paper at ..."; the venue comes from the series
 %                field, e.g. "UIST '26" → "UIST 2026")
 %    venue     = {Best of CHI 2026}                 replaces the whole venue line
-%    award     = {Best Paper Award}                 shown next to the venue
+%    award     = {Best Demo at UIST 2022}           a chip after the venue line;
+%                several awards: {Best Paper at CHI 2026; Best Demo at CHI 2026}
 %    hidden    = {true}                             keep it here but don't show it
 %  The doi field becomes the "ACM DL" (or "DOI") link automatically.
 % ============================================================================
@@ -34,6 +35,7 @@
   publisher = {Association for Computing Machinery},
   address   = {New York, NY, USA},
   doi       = {10.1145/3830398.3830674},
+  award	={best demo honorable mention at UIST 2026},
   abstract  = {There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers' existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x higher loads, and cut-in-place mechanisms.},
   thumbnail = {publications/5dof/thumbnail.jpg},
   pdf       = {publications/5dof/5DoF.pdf},
@@ -64,6 +66,7 @@
   publisher = {Association for Computing Machinery},
   address   = {New York, NY, USA},
   doi       = {10.1145/3772318.3791706},
+  award	={best demo award at UIST 2026; best demo award at SIGGRAPH Asia 2026},
   abstract  = {AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100\% material reuse. The system introduces three intergrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output. These actuators, combined with a high-pressure lap-sealed tube design, can sustain 200 mBar and generate forces up to 480 N, 1420 N, and 2330 N. A Blender plugin helps design the tube-based truss, place actuators, and optimize airflow routing. It exports labeled instructions for sealing, constricting, folding, inserting inlets, and adding blowers. A companion app animates the final structures. AirForce enables lightweight, portable, and human-scale applications, demonstrated by a 6-DOF VR motion platform and an 8 m tall, 16 m long animatronic T-Rex.},
   thumbnail = {publications/airforce/thumbnail.png},
   pdf       = {publications/airforce/AirForce.pdf},

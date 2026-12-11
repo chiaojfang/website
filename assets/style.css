@@ -201,8 +201,13 @@ button { font: inherit; color: inherit; }
 .pub-authors strong { font-weight: 700; }
 .pub-authors a { font-weight: inherit; text-decoration: none; }   /* co-author links (coauthors.txt) look like plain text */
 .pub-authors a:hover { opacity: .6; }
-.pub-venue { font-size: .93rem; font-weight: 700; margin-top: 2px; }
-.award { font-style: normal; color: #b26a00; font-weight: 500; margin-left: 6px; white-space: nowrap; }
+.pub-venue { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .93rem; font-weight: 500; margin-top: 2px; }
+.award {                     /* award chip after the venue (award = {...} in publications.bib) */
+  display: inline-flex; align-items: baseline; gap: 6px;   /* baseline: if the text wraps, the icon stays on the first line */
+  padding: 1px 8px; background: #ebebeb;   /* 92% grey, like the unselected portfolio filters */
+  font-weight: 500;   /* a chip moves to the next line whole; its text wraps only if it's wider than the line */
+}
+.pub-venue.many-awards > span:first-child { flex-basis: 100%; }   /* several awards: chips start on the next line */
 .pub-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; font-size: .9rem; }
 .pub-links i { margin-right: 6px; }   /* icons stay inline-block, so they aren't underlined */
 

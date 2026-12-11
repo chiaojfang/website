@@ -49,8 +49,8 @@ Replace `files/CV.pdf` with the new file, keeping the same name.
      pdf       = {publications/short-name/paper.pdf},
      video     = {https://youtu.be/...},
    ```
-   Optional: `talk`, `slides`, `poster`, `code`, `project`, `demo`, `award = {Best Paper Award}`,
-   `hidden = {true}`. The `doi` becomes the "ACM DL" link.
+   Optional: `talk`, `slides`, `poster`, `code`, `project`, `demo`, `hidden = {true}`, and
+   `award = {Best Demo at UIST 2022}` for a chip after the venue line (several awards: separate with `;`). The `doi` becomes the "ACM DL" link.
    The venue line reads "full paper at UIST 2026" (from `series = {UIST '26}`). For other kinds of papers add
    `kind = {poster}` → "poster at UIST 2026", or replace the whole line with `venue = {…}`.
 4. Commit and push. Publishing rebuilds the list automatically.
